@@ -9,3 +9,7 @@ web-app/tsconfig.tsbuildinfo
 __pycache__/
 *.pyc
 backend/database/backups/
+
+!.env.example
+!backend/.env.example
+!web-app/.env.example
