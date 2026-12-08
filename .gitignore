@@ -1,0 +1,11 @@
+﻿.env
+.env.*
+*.env
+backend/.env
+web-app/.env
+web-app/node_modules/
+web-app/dist/
+web-app/tsconfig.tsbuildinfo
+__pycache__/
+*.pyc
+backend/database/backups/
